@@ -1,0 +1,32 @@
+
+# Build output
+LlamaBackend/build/
+
+# Exported model files
+llama_model/
+openvino_model/
+*.bin
+
+# OpenVINO SDK
+LlamaBackend/openvino_genai_windows_2026.3.1.0_x86_64/
+
+# Runtime and library files
+*.dll
+*.lib
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Visual Studio files
+.vs/
+
+dark-llm-bench-main/
+
+.vscode/
+
+LlamaBackend/kernel.errors.txt
